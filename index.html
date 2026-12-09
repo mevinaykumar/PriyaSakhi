@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Priya’s Sakhi Boutique – Sarees, Blouses, Mehendi & Makeup</title>
+<meta name="claude:search" content="Premium online-boutique style website for Priya’s Sakhi Boutique: saree and blouse collections with add-to-cart, mehendi and bridal makeup services, journal and contact form. Maroon and gold, with real product photography of sarees, blouses and mehendi designs.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#6B1B30;--maroon2:#45101F;--gold:#C49A3A;--gold2:#E3C27A;--bg:#FBF7F0;--card:#fff;--ink:#2B1A1E;--mute:#6E5A5F;--line:#E8DCC8;--h:#6B1B30;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1C0F14;--card:#27161C;--ink:#F5EBDD;--mute:#BBA7A0;--line:#43292F;--h:#E3C27A}}
+:root[data-theme="dark"]{--bg:#1C0F14;--card:#27161C;--ink:#F5EBDD;--mute:#BBA7A0;--line:#43292F;--h:#E3C27A}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:300 16px/1.7 Jost,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+svg.art{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* ticker */
+.tick{background:var(--maroon2);color:var(--gold2);font-size:13px;overflow:hidden;white-space:nowrap;padding:8px 0}
+.tick div{display:inline-block;animation:mq 30s linear infinite}.tick span{margin:0 34px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--bg);transition:box-shadow .3s}
+header.sc{box-shadow:0 6px 24px #0002}header.sc .nav{height:60px}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px;transition:height .3s}
+nav ul{display:flex;gap:28px;list-style:none;padding:0}
+nav a{font-size:15px;padding:6px 0;background:linear-gradient(var(--gold),var(--gold)) 0 100%/0 2px no-repeat;transition:background-size .3s}
+nav a:hover,nav a.on{background-size:100% 2px}
+.logo{display:flex;align-items:center;gap:10px}
+.mono{font:600 44px/1 "Cormorant Garamond",serif;color:var(--h)}.mono b{color:var(--gold);margin-left:-11px}
+.lt{line-height:1.05}.lt span{display:block}.lt .a{font:600 23px "Cormorant Garamond",serif;color:var(--h)}.lt .b{font-size:10px;letter-spacing:.38em;color:var(--gold)}
+.ic{display:flex;justify-content:flex-end;gap:6px}
+.ib{background:none;border:0;position:relative;padding:8px;display:grid;place-items:center}
+.ib svg{width:23px;height:23px;stroke:var(--ink);fill:none;stroke-width:1.5}
+.ib em{position:absolute;top:1px;right:0;background:var(--maroon);color:#fff;font:500 10px/17px Jost;min-width:17px;border-radius:9px;text-align:center;font-style:normal}
+.menu{display:none}
+.btn{display:inline-block;background:var(--maroon);color:#fff;padding:14px 30px;border:1px solid var(--maroon);font:400 15px Jost;letter-spacing:.04em;position:relative;overflow:hidden;z-index:0;transition:color .35s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateY(101%);transition:transform .35s;z-index:-1}
+.btn:hover{color:#2B1A1E}.btn:hover::before{transform:none}
+.btn.o{background:transparent;border-color:var(--gold);color:inherit}
+.btn.g{background:var(--gold);border-color:var(--gold);color:#2B1A1E}.btn.g::before{background:#fff}
+/* hero */
+.hero{position:relative;height:clamp(560px,82vh,700px);overflow:hidden;background:var(--maroon2)}
+.sl{position:absolute;inset:0;opacity:0;transition:opacity 1s;pointer-events:none}
+.sl.on{opacity:1;pointer-events:auto}
+.sl .tx{position:relative;z-index:2;height:auto;display:flex;flex-direction:column;justify-content:center;gap:22px;color:#fff;max-width:600px}
+.sl h1{font-size:clamp(34px,5.4vw,76px);font-weight:500}
+.sl p{color:#F0DED2;max-width:420px}
+.sl .tx>*{opacity:0;transform:translateY(24px);transition:.8s}
+.sl.on .tx>*{opacity:1;transform:none}.sl.on .tx>:nth-child(2){transition-delay:.15s}.sl.on .tx>:nth-child(3){transition-delay:.3s}
+.sl .wrap{height:100%;padding:0 84px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.sl .pic{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:3/4;border-radius:999px 999px 8px 8px;overflow:hidden;border:2px solid var(--gold);box-shadow:0 0 0 10px #ffffff12,0 30px 60px #0006;opacity:0;transform:translateY(24px) scale(.96);transition:opacity 1s .2s,transform 1s .2s}
+.sl.on .pic{opacity:1;transform:none}
+.dots{position:absolute;bottom:26px;left:0;right:0;z-index:5;display:flex;justify-content:center;gap:10px}
+.dots button{width:34px;height:3px;border:0;background:#fff6;padding:0;position:relative;overflow:hidden}
+.dots button.on::after{content:"";position:absolute;inset:0;background:var(--gold2);animation:fill 6s linear}
+@keyframes fill{from{transform:translateX(-100%)}to{transform:none}}
+.arr{position:absolute;top:50%;z-index:5;background:#0004;border:1px solid #fff5;color:#fff;width:46px;height:46px;border-radius:50%;transform:translateY(-50%);font-size:20px}
+.arr:hover{background:var(--gold);color:#2B1A1E}.al{left:18px}.ar{right:18px}
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line);text-align:center}
+.trust div{padding:20px 10px;font-size:14px;color:var(--mute);border-right:1px solid var(--line)}.trust div:last-child{border:0}.trust b{display:block;color:var(--h);font:600 19px "Cormorant Garamond",serif}
+/* sections */
+.sec{padding:84px 0}
+.hd{text-align:center;margin-bottom:38px}
+.hd h2{font-size:clamp(34px,4.4vw,54px);color:var(--h)}.hd p{color:var(--mute);max-width:520px;margin:8px auto 0}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.tile{position:relative;aspect-ratio:3/4.3;border-radius:999px 999px 6px 6px;overflow:hidden;display:block}
+.tile .im{position:absolute;inset:0;transition:transform .8s}.tile:hover .im{transform:scale(1.1)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#2a0a14f0 100%)}
+.tile div{position:absolute;bottom:26px;left:0;right:0;z-index:2;text-align:center;color:#fff}
+.tile h3{font-size:30px}.tile span{font-size:13px;color:#F3DDA3;text-shadow:0 1px 6px #000a}.tile h3{text-shadow:0 2px 10px #0008}
+.tabs{display:flex;justify-content:center;gap:8px;margin-bottom:32px;flex-wrap:wrap}
+.tabs button{background:none;border:1px solid var(--line);padding:9px 24px;border-radius:30px;transition:.25s}
+.tabs button.on,.tabs button:hover{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.grid{display:grid;gap:26px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.pc .im{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--line);border-radius:6px}
+.pc:hover .im>.ph{transform:scale(1.06)}
+.bd{position:absolute;top:12px;left:12px;z-index:3;background:var(--gold);color:#2B1A1E;font:500 11px Jost;padding:3px 10px;letter-spacing:.06em}
+.hrt{position:absolute;top:8px;right:8px;z-index:3;background:#fffd;border:0;width:36px;height:36px;border-radius:50%;color:var(--maroon);font-size:19px}
+.hrt.on{background:var(--maroon);color:#fff}
+.add{position:absolute;left:0;right:0;bottom:0;z-index:3;background:var(--maroon);color:#fff;border:0;padding:13px;transform:translateY(101%);transition:transform .3s}
+.pc:hover .add,.add:focus-visible{transform:none}
+@media(hover:none){.add{transform:none;position:static;width:100%}.pc .im{aspect-ratio:auto;border-radius:6px 6px 0 0}.pc .im>.ph{position:relative;height:auto;aspect-ratio:3/4}}
+.pc h3{font-size:23px;margin-top:12px}.pc .tg{font-size:13px;color:var(--mute)}.pc .pr{font-weight:500;color:var(--h)}
+.stars{color:var(--gold);font-size:13px;letter-spacing:2px}
+.mq{background:var(--maroon);color:var(--gold2);overflow:hidden;white-space:nowrap;padding:8px 0;font:italic 500 22px/1.3 "Cormorant Garamond",serif}
+.mq div{display:inline-block;animation:mq 26s linear infinite}.mq span{margin:0 22px}
+.par{position:relative;height:auto;min-height:260px;padding:48px 0;overflow:hidden;color:#fff;display:grid;place-items:center;text-align:center}
+.par .im{position:absolute;inset:-40px 0;will-change:transform}
+.par::after{content:"";position:absolute;inset:0;background:#2a0a14aa}
+.par .tx{position:relative;z-index:2;padding:0 22px}.par h2{font-size:clamp(28px,3.6vw,44px);font-weight:500;max-width:760px;margin:0 auto 10px}.par p{margin-bottom:18px;color:#F0DED2}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:20px}
+.stats b{font:600 clamp(44px,5vw,64px) "Cormorant Garamond",serif;color:var(--gold);display:block;line-height:1}
+.post .im{position:relative;aspect-ratio:16/11;overflow:hidden}.post .im .a{position:absolute;inset:0;transition:transform .8s}.post:hover .im .ph{transform:scale(1.08)}
+.post h3{font-size:25px;margin:6px 0 4px}.post p,.tg{color:var(--mute);font-size:15px}
+.ph-h{position:relative;overflow:hidden;color:#fff;text-align:center;padding:92px 22px;background:var(--maroon2)}
+.ph-h svg{opacity:.4}.ph-h>div{position:relative;z-index:2}.ph-h h1{font-size:clamp(40px,5.4vw,70px);font-weight:500}.ph-h p{color:var(--gold2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split .im{position:relative;aspect-ratio:4/5;border-radius:999px 999px 6px 6px;overflow:hidden}
+.split h2{font-size:clamp(32px,4vw,46px);color:var(--h);margin-bottom:14px}.split p{color:var(--mute);margin-bottom:14px}
+.rev .im{order:2}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}
+.steps div{background:var(--card);border:1px solid var(--line);padding:28px 22px;border-top:3px solid var(--gold);counter-increment:s}
+.steps div::before{content:counter(s);font:600 40px "Cormorant Garamond",serif;color:var(--gold)}
+.steps h3{font-size:24px}.steps p{font-size:15px;color:var(--mute)}
+.chips{display:flex;gap:8px;justify-content:center;margin-bottom:30px;flex-wrap:wrap}.chips button{background:none;border:1px solid var(--line);padding:7px 20px;border-radius:30px}.chips .on{background:var(--maroon);color:#fff;border-color:var(--maroon)}
+form{display:grid;gap:16px}label{font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:13px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px #C49A3A33}
+.ok{display:none;padding:14px;border:1px solid var(--gold);background:var(--card)}
+footer{background:var(--maroon2);color:#E9D8CC;padding:64px 0 24px;font-size:15px}
+footer .f{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.4fr;gap:34px}
+footer h4{font:600 21px "Cormorant Garamond",serif;color:var(--gold2);margin-bottom:10px}footer ul{padding:0}footer li{list-style:none;margin:6px 0}footer a:hover{color:var(--gold2)}
+.nl{display:flex;margin-top:10px}.nl input{border-radius:0;background:#ffffff14;border-color:#ffffff33;color:#fff}.nl button{background:var(--gold);border:0;padding:0 18px;color:#2B1A1E}
+.copy{border-top:1px solid #ffffff22;margin-top:38px;padding-top:18px;text-align:center;font-size:13px}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.gp{grid-template-columns:repeat(auto-fit,minmax(160px,268px));justify-content:center;gap:28px}
+.pc{text-align:center}.pc h3{font-size:22px;margin-top:14px}.pc .pr{font-size:17px;margin-top:2px}
+.hd h2::after{content:"";display:block;width:64px;height:2px;margin:14px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+#hd{border-bottom:1px solid var(--line)}
+.ci .t{overflow:hidden;border-radius:4px}
+.post .im{border-radius:6px}
+.stats>div{padding:22px 10px;border:1px solid var(--line);background:var(--card);border-radius:6px}
+/* floaters + drawer */
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:54px;height:54px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px #0004;animation:pulse 2.4s infinite}
+.wa svg{width:28px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #25D36688}70%{box-shadow:0 0 0 16px #25D36600}100%{box-shadow:0 0 0 0 #25D36600}}
+.top{position:fixed;right:24px;bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:40;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:var(--bg);opacity:0;pointer-events:none;transition:.3s}.top.on{opacity:1;pointer-events:auto}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:var(--bg);z-index:60;transform:translateX(105%);transition:transform .4s;display:flex;flex-direction:column;box-shadow:-10px 0 40px #0005;padding-top:env(safe-area-inset-top,0px)}
+.dr.on{transform:none}.dr header{position:static;display:flex;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line)}
+.dr h3{font-size:28px}.dr .li{flex:1;overflow:auto;padding:14px 22px}
+.ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.ci .t{position:relative;width:64px;height:80px}
+.ci button{background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+.dr .ft{padding:18px 22px;border-top:1px solid var(--line)}.dr .ft div{display:flex;justify-content:space-between;margin-bottom:12px;font-weight:500}
+.sh{position:fixed;inset:0;background:#0007;z-index:55;opacity:0;pointer-events:none;transition:.3s}.sh.on{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,120px);background:var(--maroon2);color:#fff;padding:12px 22px;z-index:70;transition:.4s;border-left:3px solid var(--gold)}.toast.on{transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+.page{display:none}.page.on{display:block}
+@media(max-width:960px){.tiles,.g4,.steps,.stats{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr}.split,footer .f{grid-template-columns:1fr}.rev .im{order:0}.split .im{max-width:420px}
+.nav{grid-template-columns:auto 1fr auto auto}.menu{display:grid}.ic{order:3}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line)}nav.open{display:block}nav ul{flex-direction:column;gap:0;padding:8px 22px}nav a{display:block;padding:12px 0}.trust{grid-template-columns:1fr 1fr}.lt .a{font-size:19px}.arr{display:none}}
+@media(max-width:560px){.g3{grid-template-columns:1fr}.g4{gap:14px}.tiles{gap:12px}.tile h3{font-size:22px}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}img{max-width:100%}
+button,.btn,a.ib{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media(min-width:1600px){.wrap{max-width:1400px}}
+@media(max-width:960px) and (min-width:561px){.hero{height:700px}.sl .pic{width:min(46%,280px)}}
+@media(max-width:380px){.wrap{padding:0 16px}.mono{font-size:36px}.lt .a{font-size:17px}.lt .b{letter-spacing:.28em}.trust div{padding:14px 6px;font-size:12px}.trust b{font-size:16px}.tabs button,.chips button{padding:8px 14px}.hero{height:700px}.sl .pic{width:min(52%,190px)}.stats b{font-size:36px}.hcl{font-size:24px}.pc h3{font-size:19px}.btn{padding:13px 22px}}
+@media(max-height:520px) and (orientation:landscape){.hero{height:560px}}
+@media(max-width:960px){.hero{height:740px}.sl .wrap{grid-template-columns:1fr;align-content:center;gap:22px;padding:0 22px}.sl .pic{order:-1;width:min(56%,230px)}.sl .tx{gap:16px;text-align:center;align-items:center}.sl p{max-width:340px}}
+@media(max-width:560px){.sec{padding:56px 0}.gp{gap:14px;grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.sl .im{transform:none}}
+
+
+/* Professional profile control and refined business navigation */
+.profile-wrap{position:relative;display:flex;align-items:center}
+.profile-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);background:linear-gradient(145deg,#fff,var(--line));display:grid;place-items:center;transition:.25s}
+.profile-btn:hover,.profile-btn[aria-expanded="true"]{background:var(--maroon);border-color:var(--maroon)}
+.profile-btn svg{width:21px;height:21px;fill:none;stroke:var(--maroon);stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.profile-btn:hover svg,.profile-btn[aria-expanded="true"] svg{stroke:#fff}
+.profile-menu{display:none;position:absolute;right:0;top:calc(100% + 14px);width:245px;padding:10px;background:var(--card);border:1px solid var(--line);box-shadow:0 18px 48px #2b1a1e24;z-index:80}
+.profile-menu.open{display:block;animation:profileIn .18s ease-out}
+@keyframes profileIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.profile-heading{display:flex;gap:11px;align-items:center;padding:10px 9px 14px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.avatar{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--maroon);color:var(--gold2);font:600 16px "Cormorant Garamond",serif}
+.profile-heading b,.profile-heading small{display:block}.profile-heading b{font:600 17px "Cormorant Garamond",serif;color:var(--h)}.profile-heading small{font-size:11px;color:var(--mute)}
+.profile-menu>a,.profile-menu>button{display:block;width:100%;padding:10px;text-align:left;background:none;border:0;font-size:13px;color:var(--ink)}
+.profile-menu>a:hover,.profile-menu>button:hover{background:var(--bg);color:var(--h)}
+.ic{align-items:center;gap:8px}
+@media(max-width:960px){.profile-menu{right:0}.profile-btn{width:38px;height:38px}}
+
+/* Customer testimonials */
+.eyebrow{display:block;color:var(--gold);font-size:11px;letter-spacing:.19em;text-transform:uppercase;margin-bottom:10px}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.testimonial-card{position:relative;min-height:235px;padding:28px 25px;background:var(--card);border:1px solid var(--line);border-top:2px solid var(--gold);box-shadow:0 12px 34px #45101f0a}
+.quote-mark{position:absolute;right:20px;top:4px;font:600 68px/1 "Cormorant Garamond",serif;color:var(--gold2);opacity:.8}
+.stars{color:var(--gold);letter-spacing:3px;font-size:13px;margin-bottom:17px}
+.testimonial-card h3{font-size:24px;margin-bottom:9px;color:var(--h)}
+.testimonial-card p{font-size:14px;color:var(--mute);line-height:1.7}
+.review-name{display:block;margin-top:20px;padding-top:12px;border-top:1px solid var(--line);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.testimonial-cta{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:28px;padding:20px 24px;background:var(--bg);border:1px solid var(--line)}
+.testimonial-cta p{color:var(--ink);font-size:14px}
+@media(max-width:760px){.testimonial-grid{grid-template-columns:1fr}.testimonial-card{min-height:0}.testimonial-cta{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="tick"><div id="tk"></div></div>
+<header id="hd"><div class="wrap nav">
+ <button class="ib menu" id="mb" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+ <nav id="nv"><ul>
+  <li><a href="#home" data-p="home">Home</a></li><li><a href="#about" data-p="about">About</a></li><li><a href="#services" data-p="services">Services</a></li><li><a href="#blog" data-p="blog">Blog</a></li><li><a href="#contact" data-p="contact">Contact</a></li>
+ </ul></nav>
+ <a href="#home" class="logo" aria-label="Priya’s Sakhi Boutique home"><span class="mono">P<b>S</b></span><span class="lt"><span class="a">Priya’s Sakhi</span><span class="b">BOUTIQUE</span></span></a>
+ <div class="ic"><button class="ib" aria-label="Wishlist"><svg viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg><em id="wc">0</em></button>
+ <button class="ib" id="cb" aria-label="Open cart"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/></svg><em id="cc">0</em></button>
+ <div class="profile-wrap">
+  <button class="profile-btn" id="profileBtn" aria-label="Open profile menu" aria-expanded="false">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c.7-4 3.2-6 7.5-6s6.8 2 7.5 6"/></svg>
+  </button>
+  <div class="profile-menu" id="profileMenu">
+   <div class="profile-heading"><span class="avatar">PS</span><span><b>Welcome to Sakhi</b><small>Your boutique account</small></span></div>
+   <a href="#contact">My Profile</a><a href="#contact">Account Settings</a><button type="button" id="profileSignOut">Sign Out</button>
+  </div>
+ </div>
+</div>
+</div></header>
+
+<main>
+<div class="page" id="p-home">
+ <section class="hero" id="hero"></section>
+ <div class="trust"><div><b>Free alterations</b>on every blouse</div><div><b>Handpicked weaves</b>direct from weavers</div><div><b>Easy exchange</b>within 7 days</div><div><b>Bridal trials</b>makeup & mehendi</div></div>
+ <section class="sec"><div class="wrap"><div class="hd rv"><h2>Everything for your look</h2><p>One boutique for the drape, the blouse, the henna and the glow.</p></div><div class="tiles rv" id="tiles"></div></div></section>
+ <section class="sec" style="padding-top:0"><div class="wrap"><div class="hd rv"><h2>New launches</h2><p>Fresh arrivals this festive season.</p></div>
+  <div class="tabs" id="tabs"><button class="on" data-t="saree">Sarees</button><button data-t="blouse">Blouses</button><button data-t="bridal">Bridal edit</button><button data-t="makeup">Makeup</button></div>
+  <div class="grid gp" id="shop"></div><div style="text-align:center;margin-top:40px"><a class="btn o" href="#services">View all collections</a></div></div></section>
+ <div class="mq"><div id="mq"></div></div>
+ <section class="par"><div class="im" id="par"></div><div class="tx"><h2>Planning a wedding? We’ll dress the whole day.</h2><p>Saree, blouse, mehendi and makeup, coordinated by one team.</p><a class="btn g" href="#contact">Get a bridal quote</a></div></section>
+ <section class="sec" style="padding-top:0"><div class="wrap"><div class="hd rv"><h2>From our journal</h2></div><div class="grid g4 rv" id="jh"></div></div></section>
+
+ <section class="sec testimonials" id="testimonials">
+  <div class="wrap">
+   <div class="hd rv"><span class="eyebrow">A little love from our community</span><h2>Kind words, shared with Sakhi</h2><p>Real experiences from customers make our boutique even more special.</p></div>
+   <div class="testimonial-grid">
+    <article class="testimonial-card rv"><span class="quote-mark">“</span><div class="stars" aria-label="Customer review">★★★★★</div><h3>Your experience belongs here</h3><p>Add a verified customer review about their saree or shopping experience.</p><span class="review-name">Customer testimonial</span></article>
+    <article class="testimonial-card rv"><span class="quote-mark">“</span><div class="stars" aria-label="Customer review">★★★★★</div><h3>Share your Sakhi moment</h3><p>Add a real customer story about blouse tailoring, styling or service.</p><span class="review-name">Customer testimonial</span></article>
+    <article class="testimonial-card rv"><span class="quote-mark">“</span><div class="stars" aria-label="Customer review">★★★★★</div><h3>Celebrate a special occasion</h3><p>Add verified feedback from a bridal, mehendi or makeup customer.</p><span class="review-name">Customer testimonial</span></article>
+   </div>
+   <div class="testimonial-cta rv"><p>Have shopped with us? We’d love to hear about your experience.</p><a class="btn o" href="#contact">Share your feedback</a></div>
+  </div>
+ </section>
+</div>
+
+<div class="page" id="p-about">
+ <div class="ph-h"><div class="ab" data-art="a1"></div><div><h1>Our story</h1><p>A boutique built on friendship</p></div></div>
+ <section class="sec"><div class="wrap split"><div class="im" id="abimg"></div><div class="rv"><h2>Sakhi means a friend you trust</h2><p>Priya’s Sakhi began with one sewing machine and a shelf of handloom sarees. Today it is a full boutique where you find the saree, the blouse that fits it, and the artists who finish the look.</p><p>We work with weavers across Tamil Nadu, Varanasi and Madhya Pradesh, and every blouse is cut and checked in our own studio.</p><a class="btn" href="#contact">Visit the boutique</a></div></div></section>
+</div>
+
+<div class="page" id="p-services">
+ <div class="ph-h"><div class="ab" data-art="a3"></div><div><h1>Services</h1><p>Sarees, blouses, mehendi and makeup</p></div></div>
+ <section class="sec"><div class="wrap" id="svc" style="display:grid;gap:80px"></div></section>
+ <section class="sec" style="padding-top:0"><div class="wrap"><div class="hd rv"><h2>How it works</h2></div><div class="steps rv"><div><h3>Visit or call</h3><p>Tell us the occasion, date and budget.</p></div><div><h3>Choose</h3><p>Browse sarees and pick your blouse design.</p></div><div><h3>Fitting</h3><p>Two fittings so the blouse sits perfectly.</p></div><div><h3>Celebrate</h3><p>Mehendi and makeup on the day, on time.</p></div></div></div></section>
+ <section class="sec" style="padding-top:0"><div class="wrap"><div class="hd rv"><h2>Shop the collection</h2></div><div class="grid gp" id="shop2"></div></div></section>
+</div>
+
+<div class="page" id="p-blog">
+ <div class="ph-h"><div class="ab" data-art="a4"></div><div><h1>The Sakhi journal</h1><p>Style notes, care guides and bridal ideas</p></div></div>
+ <section class="sec"><div class="wrap"><div class="chips" id="chips"><button class="on" data-c="all">All</button><button data-c="Sarees">Sarees</button><button data-c="Blouses">Blouses</button><button data-c="Mehendi">Mehendi</button><button data-c="Makeup">Makeup</button></div><div class="grid g3" id="jb"></div></div></section>
+</div>
+
+<div class="page" id="p-contact">
+ <div class="ph-h"><div class="ab" data-art="a5"></div><div><h1>Visit or book with us</h1><p>We reply within one working day</p></div></div>
+ <section class="sec"><div class="wrap split" style="align-items:start">
+  <div><h2>Contact details</h2><p>Priya’s Sakhi Boutique<br>Banjara Hills, Hyderabad, Telangana</p><p>Phone: +91 98765 43210<br>Email: hello@priyassakhi.example</p><p>Open daily, 10:30 am to 8:30 pm</p><div class="im" data-art="a6" style="aspect-ratio:16/9;border-radius:6px;max-width:none"></div></div>
+  <form id="f"><label>Your name<input required autocomplete="name"></label><label>Phone<input required type="tel" autocomplete="tel"></label><label>Email<input type="email" autocomplete="email"></label><label>I’m interested in<select><option>Sarees</option><option>Blouse stitching</option><option>Mehendi</option><option>Makeup artist</option><option>Bridal package</option></select></label><label>Message<textarea rows="4"></textarea></label><button class="btn" type="submit">Send enquiry</button><div class="ok" id="ok" role="status">Thank you. We’ll call you within one working day.</div></form>
+ </div></section>
+</div>
+</main>
+
+<footer><div class="wrap"><div class="f">
+ <div><h4>Priya’s Sakhi Boutique</h4><p>Sarees, blouses, mehendi and makeup for every celebration.</p></div>
+ <div><h4>Pages</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#blog">Blog</a></li><li><a href="#contact">Contact</a></li></ul></div>
+ <div><h4>Services</h4><ul><li>Sarees</li><li>Blouses</li><li>Mehendi</li><li>Makeup artists</li></ul></div>
+ <div><h4>Get festive offers</h4><form class="nl" id="nl"><input type="email" required placeholder="Your email" aria-label="Email"><button>Join</button></form></div>
+</div><div class="copy">© 2026 Priya’s Sakhi Boutique. All rights reserved.</div></div></footer>
+
+<a class="wa" href="#contact" aria-label="Chat with us"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-3-.7-2.5-1.1-4.100-3.600-4.200-3.800-.1-.1-1-1.300-1-2.500s.6-1.800.9-2c.2-.2.5-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.100 0 .3-.1.500l-.4.500c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2 1.300 2.300 1.400.3.100.4.100.6-.1l.8-1c.2-.2.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.200.1.700-.1 1.200z"/></svg></a>
+<button class="top" id="tp" aria-label="Back to top">↑</button>
+<div class="sh" id="sh"></div>
+<aside class="dr" id="dr" aria-label="Cart"><header><h3>Your cart</h3><button class="ib" id="cx" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header><div class="li" id="li"></div><div class="ft"><div><span>Total</span><span id="tot">₹ 0</span></div><a class="btn" style="display:block;text-align:center" href="#contact" id="co">Enquire to order</a></div></aside>
+<div class="toast" id="ts" role="status"></div>
+
+<script>
+var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var uid=0;
+function art(c1,c2,v,w,h){w=w||300;h=h||400;var i=++uid,s=v?-1:1;
+return '<svg class="art" viewBox="0 0 '+w+' '+h+'" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g'+i+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+c1+'"/><stop offset="1" stop-color="'+c2+'"/></linearGradient><pattern id="p'+i+'" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate('+(v?25:-15)+')"><path d="M23 6c9 7 9 20 0 27-9-7-9-20 0-27z" fill="none" stroke="#E3C27A" stroke-opacity=".5"/><circle cx="23" cy="40" r="2" fill="#E3C27A" fill-opacity=".6"/></pattern></defs><rect width="'+w+'" height="'+h+'" fill="url(#g'+i+')"/><rect width="'+w+'" height="'+h+'" fill="url(#p'+i+')"/><g transform="translate('+(s<0?w:0)+' 0) scale('+s+' 1)"><path d="M0 0L'+w*.5+' 0 '+w*.1+' '+h+' 0 '+h+'z" fill="#fff" opacity=".07"/><path d="M'+w*.55+' 0L'+w*.75+' 0 '+w*.4+' '+h+' '+w*.2+' '+h+'z" fill="#000" opacity=".1"/></g><rect y="'+h*.86+'" width="'+w+'" height="'+h*.14+'" fill="#C49A3A"/><rect y="'+h*.88+'" width="'+w+'" height="'+h*.015+'" fill="#6B1B30" opacity=".5"/><rect y="'+h*.94+'" width="'+w+'" height="'+h*.015+'" fill="#6B1B30" opacity=".5"/></svg>'}
+var IMG={"s1": "assets/images/saree-maroon.jpg", "s2": "assets/images/saree-floral-satin.jpg", "s3": "assets/images/saree-drape-jacket.jpg", "b1": "assets/images/blouse-pink-peacock.jpg", "b2": "assets/images/blouse-teal-mirror.jpg", "m1": "assets/images/mehendi-circle-motif.jpg", "m2": "assets/images/mehendi-floral-hand.jpg"};
+IMG.mk1="assets/images/makeup-bridal.jpg";IMG.mk2="assets/images/makeup-golden-eye.jpg";
+var FACE="object-position:50% 10%;transform:scale(1.7);transform-origin:50% 12%";
+function pic(k,o){return '<img class="ph" src="'+IMG[k]+'" alt="" loading="lazy" decoding="async"'+(o?' style="'+o+'"':'')+'>'}
+var S={a1:["#4A1021","#C49A3A",0],a2:["#6B1B30","#B04A5E",0],a3:["#1F5A52","#C49A3A",1],a4:["#3C2A6B","#D07A9E",1],a5:["#4A1021","#9A3B1B",0],a6:["#2E4A3A","#C49A3A",1]};
+$("#abimg").innerHTML=pic("s3");
+$$("[data-art]").forEach(function(e){var a=S[e.dataset.art];e.style.position=e.classList.contains("ab")?"absolute":"relative";if(e.classList.contains("ab"))e.style.inset=0;e.innerHTML=art(a[0],a[1],a[2],600,500)});
+/* data */
+var P={saree:[["Maroon Scalloped Saree","Georgette · Gold scallop border",6200,"s1","New","object-position:50% 20%"],["Floral Satin Saree","Printed satin · Checked pallu",8900,"s2","Bestseller",""],["Drape Saree with Jacket","Pre-draped · Embroidered jacket",14500,"s3","New",""],["Pastel Floral Satin Saree","Satin · Festive floral print",7900,"s2","","object-position:50% 78%"]],
+blouse:[["Pink Peacock Zari Blouse","Aari and zari work · Padded",4800,"b1","Bestseller",""],["Teal Mirror Work Blouse","Mirror and thread work",3900,"b2","New",""]],
+bridal:[["Bridal Floral Mehendi","Full hand · Natural henna",6500,"m2","Popular",""],["Circle Motif Mehendi","Minimal · Palm and fingertips",2500,"m1","New",""],["Maroon Bridal Saree Set","Saree + blouse styling",16500,"s1","","object-position:50% 20%"]],
+makeup:[["HD Bridal Makeup","Trial included · Long wear",12000,"mk1","Popular","object-position:62% 50%"],["Golden Smokey Eye Look","Party and sangeet glam",5500,"mk2","New",""],["Bridal Makeup + Hairstyling","Full day package",15000,"mk1","","object-position:45% 40%"]]};
+var J=[["How to pick a silk saree that lasts","Sarees","12 Nov 2026","Check the weave, the zari and the pallu before you buy.","s1","object-position:50% 15%"],["Blouse necklines that suit every saree","Blouses","28 Oct 2026","Boat, square, V and high neck compared.","b2",""],["Mehendi ideas for the modern bride","Mehendi","05 Oct 2026","Trending motifs and how long the colour lasts.","m2","object-position:50% 40%"],["Your bridal makeup timeline","Makeup","19 Sep 2026","What to book, and when, in the month before the wedding.","mk1","object-position:62% 50%"],["Golden eyes for your sangeet","Makeup","06 Sep 2026","Warm shimmer shades and blending tips that photograph well.","mk2",""],["Storing sarees the right way","Sarees","02 Sep 2026","Fold, air and wrap to keep zari bright for years.","s2","object-position:50% 70%"],["Minimal mehendi for fingertips and palms","Mehendi","22 Aug 2026","Circle motifs that look elegant and dry fast.","m1",""],["Festive colours this season","Sarees","14 Aug 2026","Our picks from Diwali to wedding season.","s3","object-position:50% 55%"],["Choosing a blouse for heavy sarees","Blouses","03 Aug 2026","Mirror and zari work that balance a plain drape.","b1",""]];
+var money=function(n){return "₹ "+n.toLocaleString("en-IN")};
+/* ticker + marquee */
+$("#tk").innerHTML=(function(){var t='<span>Free alterations on every blouse</span><span>Cash on delivery available</span><span>Easy exchange within 7 days</span><span>Book a free bridal makeup trial</span>';return t+t+t+t})();
+$("#mq").innerHTML=(function(){var t="<span>Sarees</span><span>✦</span><span>Blouses</span><span>✦</span><span>Mehendi</span><span>✦</span><span>Makeup</span><span>✦</span>";return t+t+t+t})();
+$("#par").innerHTML=art("#4A1021","#C49A3A",1,1200,500);
+/* hero */
+var H=[["Sarees chosen for your big day","Silk, satin and georgette in classic and modern drapes.","#4A1021","#7A2238","Shop sarees","#services","s1","object-position:50% 20%"],["Blouses stitched to fit you, in seven days","Custom cuts, aari work and two free fittings.","#3B1440","#6B2A5E","Design your blouse","#services","b1",""],["Mehendi, drawn by hand with natural henna","Bridal and festive designs by experienced artists.","#1F3A2C","#3E6B4F","Book mehendi","#contact","m2",""],["Bridal makeup that lasts all day","HD makeup, hair styling and a free trial session.","#4A2A0E","#8A5A22","Book makeup","#contact","mk1","object-position:62% 50%"]];
+$("#hero").innerHTML=H.map(function(h,i){return '<div class="sl'+(i?'':' on')+'" style="background:radial-gradient(circle at 78% 45%,'+h[3]+','+h[2]+' 62%)"><div class="wrap"><div class="tx"><h1>'+h[0]+'</h1><p>'+h[1]+'</p><div><a class="btn g" href="'+h[5]+'">'+h[4]+'</a></div></div><div class="pic">'+pic(h[6],h[7])+'</div></div></div>'}).join("")+'<button class="arr al" aria-label="Previous">‹</button><button class="arr ar" aria-label="Next">›</button><div class="dots">'+H.map(function(_,i){return '<button aria-label="Slide '+(i+1)+'"'+(i?'':' class="on"')+'></button>'}).join("")+'</div>';
+var cur=0,tm;function go(n){var s=$$(".sl"),d=$$(".dots button");cur=(n+s.length)%s.length;s.forEach(function(e,i){e.classList.toggle("on",i==cur)});d.forEach(function(e,i){e.classList.remove("on");if(i==cur){void e.offsetWidth;e.classList.add("on")}});clearTimeout(tm);tm=setTimeout(function(){go(cur+1)},6000)}
+$(".al").onclick=function(){go(cur-1)};$(".ar").onclick=function(){go(cur+1)};$$(".dots button").forEach(function(b,i){b.onclick=function(){go(i)}});go(0);
+/* tiles */
+var T=[["Sarees","240+ designs","s1","object-position:50% 20%"],["Blouses","Made to measure","b1",""],["Mehendi","Bridal & festive","m2",""],["Makeup","Bridal & party","mk1","object-position:62% 50%"]];
+$("#tiles").innerHTML=T.map(function(t){return '<a class="tile" href="#services"><div class="im" style="position:absolute;inset:0">'+pic(t[2],t[3])+'</div><div><h3>'+t[0]+'</h3><span>'+t[1]+'</span></div></a>'}).join("");
+/* products */
+var wl=0,cart=[];
+function card(p,id){return '<article class="pc rv"><div class="im">'+pic(p[3],p[5])+(p[4]?'<span class="bd">'+p[4]+'</span>':'')+'<button class="hrt" aria-label="Add to wishlist">♡</button><button class="add" data-id="'+id+'">Add to cart</button></div><h3>'+p[0]+'</h3><div class="tg">'+p[1]+'</div><div class="stars">★★★★★</div><div class="pr">'+money(p[2])+'</div></article>'}
+var ALL=[].concat(P.saree,P.blouse,P.bridal,P.makeup);
+function shop(k){$("#shop").innerHTML=P[k].map(function(p){return card(p,ALL.indexOf(p))}).join("");bind($("#shop"));reveal()}
+$("#shop2").innerHTML=P.saree.concat(P.blouse,P.makeup).map(function(p){return card(p,ALL.indexOf(p))}).join("");
+function bind(r){$$(".hrt",r).length;[].forEach.call(r.querySelectorAll(".hrt"),function(b){b.onclick=function(){var on=b.classList.toggle("on");b.textContent=on?"♥":"♡";wl+=on?1:-1;$("#wc").textContent=wl}});[].forEach.call(r.querySelectorAll(".add"),function(b){b.onclick=function(){cart.push(ALL[+b.dataset.id]);draw();toast("Added to your cart")}})}
+function $$$(s,r){return [].slice.call((r||document).querySelectorAll(s))}
+$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+shop("saree");bind($("#shop2"));
+$("#tabs").onclick=function(e){var b=e.target.closest("button");if(!b)return;$$("#tabs button").forEach(function(x){x.classList.toggle("on",x==b)});shop(b.dataset.t)};
+/* cart */
+function draw(){$("#cc").textContent=cart.length;$("#tot").textContent=money(cart.reduce(function(a,p){return a+p[2]},0));$("#li").innerHTML=cart.length?cart.map(function(p,i){return '<div class="ci"><div class="t">'+pic(p[3],p[5])+'</div><div><b>'+p[0]+'</b><div class="tg">'+money(p[2])+'</div></div><button data-i="'+i+'">Remove</button></div>'}).join(""):'<p class="tg" style="padding:30px 0">Your cart is empty. Add a saree or blouse to start.</p>';$$("#li button").forEach(function(b){b.onclick=function(){cart.splice(+b.dataset.i,1);draw()}})}
+function dr(o){$("#dr").classList.toggle("on",o);$("#sh").classList.toggle("on",o)}
+$("#cb").onclick=function(){dr(true)};$("#cx").onclick=$("#sh").onclick=$("#co").onclick=function(){dr(false)};draw();
+function toast(m){var t=$("#ts");t.textContent=m;t.classList.add("on");setTimeout(function(){t.classList.remove("on")},1800)}
+/* blog */
+function blog(c,id,n){$(id).innerHTML=J.filter(function(j){return c=="all"||j[1]==c}).slice(0,n||9).map(function(j){return '<a class="post rv" href="#blog"><div class="im">'+pic(j[4],j[5])+'</div><div class="tg" style="margin-top:12px">'+j[1]+' · '+j[2]+'</div><h3>'+j[0]+'</h3><p>'+j[3]+'</p></a>'}).join("");reveal()}
+blog("all","#jh",4);blog("all","#jb");
+$("#chips").onclick=function(e){var b=e.target.closest("button");if(!b)return;$$("#chips button").forEach(function(x){x.classList.toggle("on",x==b)});blog(b.dataset.c,"#jb")};
+/* services */
+var V=[["Sarees","Silk, cotton, organza and designer drapes. Pre-pleating and fall-and-pico stitching included.","s1","object-position:50% 20%"],["Blouses","Custom stitching with aari and maggam work, padded and back-design cuts, ready in seven days.","b1",""],["Mehendi","Bridal, sangeet and festival designs made with natural henna by experienced artists.","m2",""],["Makeup artists","Bridal, engagement and party makeup with hair styling and a free trial session.","mk1","object-position:62% 50%"]];
+$("#svc").innerHTML=V.map(function(v,i){return '<div class="split'+(i%2?' rev':'')+'"><div class="im">'+pic(v[2],v[3])+'</div><div class="rv"><h2>'+v[0]+'</h2><p>'+v[1]+'</p><a class="btn" href="#contact">Enquire now</a></div></div>'}).join("");
+/* reveal + counters */
+var io=window.IntersectionObserver?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");$$("[data-n]",e.target).forEach(count);io.unobserve(e.target)}})},{threshold:.15}):null;
+function reveal(){if(!io){$$(".rv").forEach(function(e){e.classList.add("in")});return}$$(".rv:not(.in)").forEach(function(e){io.observe(e)})}
+function fmt(n){return n.toLocaleString("en-IN")}
+function count(el){if(el.done)return;el.done=1;var n=+el.dataset.n,t0=Date.now();el.textContent="0";var id=setInterval(function(){var k=Math.min(1,(Date.now()-t0)/1600);el.textContent=fmt(Math.round(n*(1-Math.pow(1-k,3))))+(k==1?"+":"");if(k==1)clearInterval(id)},30)}
+$$("[data-n]").forEach(function(e){e.textContent=fmt(+e.dataset.n)+"+"});
+/* scroll fx */
+addEventListener("scroll",function(){var y=scrollY;$("#hd").classList.toggle("sc",y>40);$("#tp").classList.toggle("on",y>700);var p=$(".par");if(p&&p.offsetParent){var r=p.getBoundingClientRect();$("#par").style.transform="translateY("+(r.top*-.06)+"px)"}},{passive:true});
+$("#tp").onclick=function(){scrollTo({top:0,behavior:"smooth"})};
+
+// Profile menu interaction (visual account menu; connect authentication before production use)
+(function(){
+ var trigger=document.getElementById("profileBtn"),menu=document.getElementById("profileMenu");
+ if(!trigger||!menu)return;
+ function close(){menu.classList.remove("open");trigger.setAttribute("aria-expanded","false")}
+ trigger.addEventListener("click",function(e){e.stopPropagation();var open=!menu.classList.contains("open");menu.classList.toggle("open",open);trigger.setAttribute("aria-expanded",String(open))});
+ document.addEventListener("click",function(e){if(!menu.contains(e.target)&&!trigger.contains(e.target))close()});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+ document.getElementById("profileSignOut").addEventListener("click",function(){close();toast("Connect sign-out to your account system")});
+})();
+
+/* routing + forms */
+var pages=["home","about","services","blog","contact"];
+function route(){var h=(location.hash||"#home").slice(1);if(pages.indexOf(h)<0)h="home";pages.forEach(function(p){$("#p-"+p).classList.toggle("on",p===h)});$$("nav a").forEach(function(a){a.classList.toggle("on",a.dataset.p===h)});$("#nv").classList.remove("open");scrollTo(0,0);reveal()}
+addEventListener("hashchange",route);route();
+$("#mb").onclick=function(){$("#nv").classList.toggle("open")};
+$("#f").onsubmit=function(e){e.preventDefault();$("#ok").style.display="block";e.target.reset()};
+$("#nl").onsubmit=function(e){e.preventDefault();e.target.reset();toast("Thanks for joining")};
+</script>
+</body>
+</html>
